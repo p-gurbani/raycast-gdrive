@@ -1,0 +1,64 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "google-drive",
+  "title": "Google Drive",
+  "description": "Search, preview, and upload Google Drive files and folders from Raycast.",
+  "icon": "google-drive-icon.png",
+  "author": "pankaj_gurbani",
+  "categories": ["Productivity", "Applications"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "search-drive",
+      "title": "Search Drive",
+      "subtitle": "Google Drive",
+      "description": "Search and browse Google Drive files and folders",
+      "mode": "view",
+      "icon": "command-search-drive.png"
+    },
+    {
+      "name": "upload-to-drive",
+      "title": "Upload to Drive",
+      "subtitle": "Google Drive",
+      "description": "Upload Finder selection to a Google Drive folder",
+      "mode": "view",
+      "icon": "command-upload-drive.png"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "password",
+      "required": true,
+      "title": "Google OAuth Client ID",
+      "description": "iOS OAuth client ID from Google Cloud Console (Bundle ID: com.raycast)",
+      "placeholder": "xxxxxxxx.apps.googleusercontent.com"
+    },
+    {
+      "name": "defaultUploadFolderId",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Upload Folder ID",
+      "description": "Optional Google Drive folder ID used as the default upload destination"
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.103.6",
+    "@raycast/utils": "^1.19.1"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "22.13.10",
+    "@types/react": "19.0.10",
+    "eslint": "^8.57.1",
+    "prettier": "^3.5.3",
+    "typescript": "^5.8.2"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "fix-lint": "ray lint --fix",
+    "lint": "ray lint",
+    "publish": "ray publish"
+  }
+}
